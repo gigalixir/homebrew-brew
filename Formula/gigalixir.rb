@@ -4,27 +4,27 @@
 class Gigalixir < Formula
   desc "Gigalixir CLI"
   homepage "https://www.gigalixir.com"
-  version "1.41.0"
+  version "1.43.0"
 
   on_macos do
     on_arm do
-      url "https://get.gigalixir.com/cli/v1.41.0/gigalixir-darwin-arm64"
-      sha256 "43af2b43362995f86dfc4b37b78719881ef0e093aef5c95125f0e5e1b727058b"
+      url "https://get.gigalixir.com/cli/v1.43.0/gigalixir-darwin-arm64"
+      sha256 "2c71552dd4c7b9d864b7822e0f12fc5cc5ce2d33d11fa10030f1bd144fe90d61"
     end
     on_intel do
-      url "https://get.gigalixir.com/cli/v1.41.0/gigalixir-darwin-amd64"
-      sha256 "00f0a2be2d3d960e60e584e9d6c3d9f51e5037942614007475d52efa854bffa4"
+      url "https://get.gigalixir.com/cli/v1.43.0/gigalixir-darwin-amd64"
+      sha256 "9eafdb2e71441a50af42e9f9287b4544ad0bc0bb2978efdaf176ddfe203ae229"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.gigalixir.com/cli/v1.41.0/gigalixir-linux-arm64"
-      sha256 "f6724c3dcaf1e641d8d5e3708d39fc8b909c210c0bbfd086f472f501def6b4f2"
+      url "https://get.gigalixir.com/cli/v1.43.0/gigalixir-linux-arm64"
+      sha256 "4f6319e94f075e52176f1ceec86fdb04ba5333aecf7cc04dd88300bf068d3e1d"
     end
     on_intel do
-      url "https://get.gigalixir.com/cli/v1.41.0/gigalixir-linux-amd64"
-      sha256 "d51a280fa7b5a16224ee5d62741dbbd9390a192492ba6fa389c72bf446ac6015"
+      url "https://get.gigalixir.com/cli/v1.43.0/gigalixir-linux-amd64"
+      sha256 "304bc362a86c3442819c6831c33dbd38e2ecd1edfab6a71f5ae902ab7f346f5c"
     end
   end
 
